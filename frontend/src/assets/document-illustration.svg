@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6c5ce7"/>
+      <stop offset="100%" stop-color="#8e7cf3"/>
+    </linearGradient>
+    <linearGradient id="docGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1effd"/>
+    </linearGradient>
+  </defs>
+  <!-- rounded backdrop -->
+  <rect x="10" y="10" width="380" height="300" rx="28" fill="url(#bgGrad)" opacity="0.12"/>
+  <!-- folder back -->
+  <path d="M60 90 q0 -14 14 -14 h70 l22 24 h160 q14 0 14 14 v150 q0 14 -14 14 H74 q-14 0 -14 -14 Z" fill="#c9c2f7"/>
+  <!-- document 1 -->
+  <g transform="rotate(-6 150 190)">
+    <rect x="100" y="110" width="110" height="150" rx="10" fill="url(#docGrad)" stroke="#d8d3f8"/>
+    <rect x="115" y="132" width="70" height="8" rx="4" fill="#6c5ce7" opacity="0.8"/>
+    <rect x="115" y="152" width="80" height="6" rx="3" fill="#b3aaf0"/>
+    <rect x="115" y="166" width="60" height="6" rx="3" fill="#b3aaf0"/>
+    <rect x="115" y="180" width="75" height="6" rx="3" fill="#d5d0f5"/>
+    <rect x="115" y="194" width="50" height="6" rx="3" fill="#d5d0f5"/>
+    <circle cx="190" cy="240" r="12" fill="#00b894"/>
+    <path d="M185 240 l4 4 l7 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- document 2 (front) -->
+  <g transform="rotate(5 260 190)">
+    <rect x="200" y="100" width="120" height="160" rx="10" fill="#ffffff" stroke="#d8d3f8"/>
+    <rect x="216" y="122" width="80" height="9" rx="4" fill="#4834d4"/>
+    <rect x="216" y="144" width="88" height="6" rx="3" fill="#b3aaf0"/>
+    <rect x="216" y="158" width="66" height="6" rx="3" fill="#b3aaf0"/>
+    <rect x="216" y="172" width="80" height="6" rx="3" fill="#d5d0f5"/>
+    <rect x="216" y="186" width="58" height="6" rx="3" fill="#d5d0f5"/>
+    <rect x="216" y="200" width="72" height="6" rx="3" fill="#d5d0f5"/>
+    <!-- review stamp -->
+    <circle cx="296" cy="236" r="16" fill="#fdcb6e"/>
+    <path d="M289 236 l5 5 l10 -11" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- floating pen -->
+  <g transform="rotate(40 330 120)">
+    <rect x="322" y="70" width="12" height="86" rx="6" fill="#4834d4"/>
+    <path d="M322 156 l6 16 l6 -16 Z" fill="#2d1fa5"/>
+  </g>
+  <!-- cloud dots -->
+  <circle cx="52" cy="52" r="10" fill="#a29bfe" opacity="0.6"/>
+  <circle cx="348" cy="270" r="14" fill="#a29bfe" opacity="0.5"/>
+  <circle cx="356" cy="48" r="7" fill="#fd79a8" opacity="0.55"/>
+</svg>

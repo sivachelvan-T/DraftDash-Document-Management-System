@@ -1,0 +1,34 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" fill="none">
+  <defs>
+    <linearGradient id="appBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4834d4"/>
+      <stop offset="100%" stop-color="#686de0"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="30" width="180" height="210" rx="16" fill="url(#appBg)" opacity="0.15"/>
+  <rect x="60" y="50" width="140" height="180" rx="12" fill="#ffffff" stroke="#d8d3f8"/>
+  <rect x="90" y="38" width="80" height="24" rx="8" fill="#4834d4"/>
+  <rect x="76" y="76" width="108" height="8" rx="4" fill="#6c5ce7"/>
+  <rect x="76" y="94" width="90" height="6" rx="3" fill="#b3aaf0"/>
+  <rect x="76" y="108" width="100" height="6" rx="3" fill="#d5d0f5"/>
+  <rect x="76" y="122" width="70" height="6" rx="3" fill="#d5d0f5"/>
+  <rect x="76" y="150" width="108" height="26" rx="8" fill="#eeecfb"/>
+  <rect x="84" y="158" width="60" height="10" rx="5" fill="#00b894"/>
+  <rect x="76" y="188" width="108" height="26" rx="8" fill="#eeecfb"/>
+  <rect x="84" y="196" width="48" height="10" rx="5" fill="#fdcb6e"/>
+  <g transform="rotate(6 320 130)">
+    <rect x="260" y="60" width="110" height="140" rx="10" fill="#ffffff" stroke="#d8d3f8"/>
+    <rect x="274" y="78" width="60" height="8" rx="4" fill="#4834d4"/>
+    <rect x="274" y="96" width="82" height="6" rx="3" fill="#b3aaf0"/>
+    <rect x="274" y="110" width="64" height="6" rx="3" fill="#d5d0f5"/>
+    <rect x="274" y="124" width="76" height="6" rx="3" fill="#d5d0f5"/>
+    <rect x="274" y="138" width="56" height="6" rx="3" fill="#d5d0f5"/>
+    <circle cx="344" cy="176" r="12" fill="#0984e3"/>
+    <path d="M339 176 l4 4 l7 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(12 320 150)" opacity="0.55">
+    <rect x="248" y="72" width="110" height="140" rx="10" fill="#f3f1fd" stroke="#e2def9"/>
+  </g>
+  <circle cx="386" cy="36" r="9" fill="#a29bfe" opacity="0.6"/>
+  <circle cx="30" cy="220" r="12" fill="#fd79a8" opacity="0.4"/>
+</svg>
